@@ -19,6 +19,7 @@ Group members: [how to create, document and maintain repositories](https://githu
 | [MC-DFM](https://github.com/pozzo-research-group/MC-DFM) | The Monte Carlo Distribution Function Method (MC-DFM) is applied to model the small angle scattering curves of large biomolecular assemblies. |
 | [micelles](https://github.com/pozzo-research-group/micelles) | Form factors ofblock copolymer micelles with spherical, ellipsoidal and cylindrical cores |
 | [pispis](https://github.com/pozzo-research-group/pispis) | This repository include the protocol and tools for running an experiment on absolute scaling on pispis |
+| [PRG-NOMAD-ELN-Generic](https://github.com/pozzo-research-group/PRG-NOMAD-ELN-Generic) | Electronic lab notebook of the Pozzo Research Group on NOMAD: a shared schema, data rules and Python tools that turn lab records into linked, searchable data |
 | [saxs_data_processing](https://github.com/pozzo-research-group/saxs_data_processing) | Tools for processing SAXS data. Mostly geared towards data from Xenocs instrument |
 | [theia](https://github.com/pozzo-research-group/theia) | Tools and a NOMAD Oasis plugin for converting SAXS and UV-Vis data to NeXus (NXcanSAS) files |
 
